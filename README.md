@@ -24,10 +24,11 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-    uses: kzzalews/ci-workflows-pub/.github/workflows/paseo-review-dispatch.yml@v1
+    uses: kzzalews/ci-workflows-pub/.github/workflows/paseo-review-dispatch.yml@f3715c8337271d1e16a7ccc6b1047b657a9be1b7 # v1
 ```
 
-Pin to `@v1`.
+Pin to the full commit SHA behind the `v1` tag (shown above). Update the SHA
+deliberately when the shared workflow changes.
 
 The private mirror for private repositories is
 `kzzalews/ci-workflows`; keep both workflow files identical.
